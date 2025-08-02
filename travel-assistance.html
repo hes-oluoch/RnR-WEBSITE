@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Assistance | R&R-Tour and Travels</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <link rel="shortcut icon" href="./assets/images/R&R  logo.png" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .travel-assist-section {
+      padding: 100px 0;
+      background: #f5f9ff;
+      position: relative;
+    }
+    .travel-assist-section .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .travel-assist-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .travel-assist-title h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    .travel-assist-title p {
+      color: #666;
+    }
+    .assist-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .assist-card {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease-in-out;
+      text-align: center;
+    }
+    .assist-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    .assist-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      
+    }
+    .assist-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+    .assist-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-top">
+      <div class="container">
+        <a href="tel:+254-717-230-721" class="helpline-box">
+          <div class="icon-box">
+            <ion-icon name="call-outline"></ion-icon>
+          </div>
+          <div class="wrapper">
+            <p class="helpline-title">For Further Inquiries :</p>
+            <p class="helpline-number">+254-717-230-721</p>
+          </div>
+        </a>
+        <a href="index.html" class="logo">
+          <img src="./assets/images/R&R logo.png" alt="R&R logo">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="travel-assist-section">
+      <div class="container">
+        <div class="travel-assist-title">
+          <p class="section-subtitle">Support Services</p>
+          <h2 class="h2 section-title">Travel Assistance</h2>
+          <p>We take care of everything — from landing to leisure. Let us help you move stress-free.</p>
+        </div>
+
+        <div class="assist-grid">
+          <div class="assist-card">
+            <img src="./assets/images/airport-transfer.webp" alt="Airport Transfer">
+            <h3>Airport Transfers</h3>
+            <p>We arrange safe and comfortable transportation from the airport to your accommodation, and back.</p>
+          </div>
+
+          <div class="assist-card">
+            <img src="./assets/images/visa-support.webp" alt="Visa Support">
+            <h3>Visa Support</h3>
+            <p>Get expert help with visa documentation, embassy appointments, and entry approvals.</p>
+          </div>
+
+          <div class="assist-card">
+            <img src="./assets/images/travel-insurance.webp" alt="Travel Insurance">
+            <h3>Travel Insurance</h3>
+            <p>Stay protected during your trip with optional insurance that covers delays, emergencies and health.</p>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 60px;">
+          <div class="center-text">
+  <a href="index.html" class="btn-back-home">← Back to Home</a>
+</div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="./assets/images/R&R logo.png" alt="R&R logo" class="footer-logo" />
+          </a>
+          <p class="footer-text">
+            Travel support done right — rely on R&R-Tour and Travels for seamless planning, transportation, and customer service.
+          </p>
+        </div>
+        <div class="footer-contact">
+          <h4 class="contact-title">Contact Us</h4>
+          <p class="contact-text">Need airport pickup, visa help or insurance?</p>
+          <ul>
+            <li class="contact-item">
+              <ion-icon name="call-outline"></ion-icon>
+              <a href="tel:+254717230721" class="contact-link">+254 717 230 721</a>
+            </li>
+            <li class="contact-item">
+              <ion-icon name="mail-outline"></ion-icon>
+              <a href="mailto:info@rrtours.com" class="contact-link">info@rrtours.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">&copy; 2025 R&R-Tour and Travels. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

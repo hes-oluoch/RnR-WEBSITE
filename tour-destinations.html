@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tour Destinations | R&R-Tour and Travels</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <link rel="shortcut icon" href="./assets/images/R&R logo.png" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .section-wrapper {
+      padding: 100px 0;
+      background: #f5f9ff;
+    }
+    .section-wrapper .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .section-subtitle,
+    .section-text {
+      text-align: center;
+      color: #666;
+    }
+    .grid-listing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 50px;
+    }
+    .card-box {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+      transition: 0.3s ease-in-out;
+    }
+    .card-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    .card-box img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card-box .card-content {
+      padding: 20px;
+    }
+    .card-box h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+    .card-box p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-top">
+      <div class="container">
+        <a href="tel:+254-717-230-721" class="helpline-box">
+          <div class="icon-box">
+            <ion-icon name="call-outline"></ion-icon>
+          </div>
+          <div class="wrapper">
+            <p class="helpline-title">For Further Inquiries :</p>
+            <p class="helpline-number">+254-717-230-721</p>
+          </div>
+        </a>
+        <a href="index.html" class="logo">
+          <img src="./assets/images/R&R logo.png" alt="R&R logo">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-wrapper">
+      <div class="container">
+        <p class="section-subtitle">Explore Africa</p>
+        <h2 class="section-title">Popular Tour Destinations</h2>
+        <p class="section-text">Discover unforgettable places handpicked for every traveler.</p>
+
+        <div class="grid-listing">
+          <div class="card-box">
+            <img src="./assets/images/maasai-mara.webp" alt="Maasai Mara">
+            <div class="card-content">
+              <h3>Maasai Mara, Kenya</h3>
+              <p>Home of the Great Migration and Big Five safaris. Experience raw African wilderness.</p>
+            </div>
+          </div>
+
+          <div class="card-box">
+            <img src="./assets/images/serengeti.webp" alt="serengeti">
+            <div class="card-content">
+              <h3>Mwanza, Tanzania</h3>
+              <p>The gateway to Mt. Kilimanjaro and Serengeti — an explorer’s paradise.</p>
+            </div>
+          </div>
+
+          <div class="card-box">
+            <img src="./assets/images/mombasa.webp" alt="Mombasa">
+            <div class="card-content">
+              <h3>Mombasa, Kenya</h3>
+              <p>Relax on sandy beaches, swim in blue waters, and enjoy coastal Swahili culture.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 60px;">
+          <div class="center-text">
+  <a href="index.html" class="btn-back-home">← Back to Home</a>
+</div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="./assets/images/R&R logo.png" alt="R&R logo" class="footer-logo" />
+          </a>
+          <p class="footer-text">
+            Discover the beauty of Africa through our guided tours and travel packages.
+          </p>
+        </div>
+        <div class="footer-contact">
+          <h4 class="contact-title">Contact Us</h4>
+          <p class="contact-text">Start planning your next adventure with R&R-Tour and Travels.</p>
+          <ul>
+            <li class="contact-item">
+              <ion-icon name="call-outline"></ion-icon>
+              <a href="tel:+254717230721" class="contact-link">+254 717 230 721</a>
+            </li>
+            <li class="contact-item">
+              <ion-icon name="mail-outline"></ion-icon>
+              <a href="mailto:info@rrtours.com" class="contact-link">info@rrtours.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">&copy; 2025 R&R-Tour and Travels. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
